@@ -1,0 +1,13 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-settings-panel',
+  templateUrl: './settings-panel.component.html',
+  styleUrls: ['./settings-panel.component.css']
+})
+export class SettingsPanelComponent {
+  crowdDensity = 'High';
+  slowHddMode = false;
+  tutorials = true;
+  skipDialogues = 'Skip By Line';
+}

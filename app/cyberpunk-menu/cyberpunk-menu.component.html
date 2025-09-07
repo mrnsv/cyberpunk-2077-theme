@@ -1,0 +1,61 @@
+<div class="menu-container">
+    <!-- Top Header -->
+    <div class="header">
+      <div class="levels">
+        <div class="level">21 <span class="label">LEVEL</span></div>
+        <div class="street-cred">29 <span class="label">STREET CRED</span></div>
+      </div>
+      <div class="stats">
+        <div class="weight">⚖ 360/392</div>
+        <div class="currency">↯ 298</div>
+      </div>
+    </div>
+  
+    <!-- Decorative line -->
+    <div class="divider"></div>
+  
+    <div class="content">
+      <!-- Top Cards -->
+      <div class="top-cards">
+        <div *ngFor="let card of topCards" class="card">
+          <div class="card-inner">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#ff5c5c" stroke-width="1.5">
+              <path d="M3 3h18v18H3z" stroke-opacity="0.2"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="card-title">{{ card.title }}</div>
+          <div class="card-percent">{{ card.percent }}%</div>
+        </div>
+      </div>
+  
+      <!-- Center Quick Nav -->
+      <div class="quick-nav">
+        <div *ngFor="let nav of centerNav" class="nav-item">
+          <div class="nav-icon" [innerHTML]="nav.icon"></div>
+          <div class="nav-label">{{ nav.label }}</div>
+        </div>
+      </div>
+  
+      <!-- Bottom Left Time + Right Floating Menu -->
+      <div class="bottom-row">
+        <div class="time-controls">
+          <div class="time">9:00 PM</div>
+          <button class="skip-btn">Skip time</button>
+        </div>
+  
+        <div class="menu-list">
+          <button *ngFor="let item of menuItems; let i = index"
+                  class="menu-item"
+                  [ngClass]="{ 'active': i === 2 }">
+            <div class="menu-icon" [innerHTML]="item.icon"></div>
+            <div class="menu-label">{{ item.label }}</div>
+            <div *ngIf="i===2" class="menu-extra">□</div>
+          </button>
+        </div>
+      </div>
+    </div>
+  
+    <div class="footer">SYSTEM LOGS • UI OVERLAY</div>
+  </div>
+  

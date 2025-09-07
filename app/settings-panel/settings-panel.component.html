@@ -1,0 +1,39 @@
+<div class="settings-panel">
+    <div class="options-list">
+      <div class="section">Performance</div>
+      <div class="option">
+        <span>Crowd Density</span>
+        <div class="selector">{{ crowdDensity }}</div>
+      </div>
+      <div class="option">
+        <span>Slow HDD Mode</span>
+        <button class="toggle" [class.on]="slowHddMode" [class.off]="!slowHddMode">
+          {{ slowHddMode ? 'ON' : 'OFF' }}
+        </button>
+      </div>
+  
+      <div class="section">Miscellaneous</div>
+      <div class="option">
+        <span>Tutorials</span>
+        <button class="toggle" [class.on]="tutorials" [class.off]="!tutorials">
+          {{ tutorials ? 'ON' : 'OFF' }}
+        </button>
+      </div>
+      <div class="option">
+        <span>Skipping Dialogues</span>
+        <div class="selector">{{ skipDialogues }}</div>
+      </div>
+    </div>
+  
+    <div class="side-actions">
+      <button>Gamma Correction [Z]</button>
+      <button>Control Scheme [X]</button>
+    </div>
+  
+    <div class="bottom-bar">
+      <span>[Esc] Close</span>
+      <span>[F1] Restore Defaults</span>
+      <span>Select</span>
+    </div>
+  </div>
+  

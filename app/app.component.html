@@ -1,0 +1,17 @@
+<div class="frame-container">
+  <!-- Tabs for switching views -->
+  <div class="tabs">
+    <button class="tab" 
+            [class.active]="activeTab === 'menu'" 
+            (click)="activeTab = 'menu'">MENU</button>
+    <button class="tab" 
+            [class.active]="activeTab === 'settings'" 
+            (click)="activeTab = 'settings'">SETTINGS</button>
+  </div>
+
+  <!-- Views -->
+  <div class="content">
+    <app-cyberpunk-menu *ngIf="activeTab === 'menu'"></app-cyberpunk-menu>
+    <app-settings-panel *ngIf="activeTab === 'settings'"></app-settings-panel>
+  </div>
+</div>
